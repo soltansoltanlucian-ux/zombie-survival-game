@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zombie Survival 🧟‍♂️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- MENIUL PRINCIPAL -->
+    <div id="mainMenu" class="screen active">
+        <div class="menu-content">
+            <h1>🧟‍♂️ ZOMBIE SURVIVAL</h1>
+            <p>Supraviețuiește cât poți!</p>
+            <button onclick="startGame()">START GAME</button>
+            <button onclick="showInstructions()">INSTRUCȚIUNI</button>
+        </div>
+    </div>
+
+    <!-- ECRANUL DE JOC -->
+    <div id="gameScreen" class="screen">
+        <div class="game-ui">
+            <div class="health-bar">
+                <div class="health-fill" id="healthFill"></div>
+                <span>❤️ <span id="healthText">100</span></span>
+            </div>
+            <div class="wave-info">
+                🌊 Val: <span id="waveNumber">1</span>
+            </div>
+            <div class="score">
+                ⭐ Scor: <span id="score">0</span>
+            </div>
+            <div class="ammo">
+                🔫 Gloante: <span id="ammo">12</span>
+            </div>
+        </div>
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+    </div>
+
+    <!-- ECRANUL GAME OVER -->
+    <div id="gameOverScreen" class="screen">
+        <div class="menu-content">
+            <h2>💀 GAME OVER</h2>
+            <p>Ai supraviețuit <span id="finalWave">0</span> valuri!</p>
+            <p>Scor final: <span id="finalScore">0</span></p>
+            <button onclick="restartGame()">JOACĂ DIN NOU</button>
+            <button onclick="showMainMenu()">MENIU PRINCIPAL</button>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
